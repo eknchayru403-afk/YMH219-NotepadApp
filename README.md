@@ -27,8 +27,19 @@ Bu proje, C# Windows Forms (.NET 10.0) kullanılarak geliştirilmiş; kullanıc�
 * Not verileri uygulamanın çalıştığı dizindeki yerel `notlar.json` dosyasında düz metin JSON olarak tutulmaktadır; bulut senkronizasyonu veya parola korumalı şifreleme desteği bulunmamaktadır.
 * İlerleyen sürümlerde zengin metin biçimlendirmelerinin (RTF/HTML) JSON içerisinde stil korumalı saklanması ve çoklu etiket (tag) desteği eklenebilir.
 
-## Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma Adımları
 
-1. Depoyu bilgisayarınıza klonlayın:
-   ```bash
-   git clone [https://github.com/eknchayru403-afk/YMH219-NotepadApp.git](https://github.com/eknchayru403-afk/YMH219-NotepadApp.git)
+1. **Depoyu Bilgisayarınıza İndirin (Clone):**
+   - Terminal veya PowerShell üzerinde `git clone https://github.com/eknchayru403-afk/YMH219-NotepadApp.git` komutunu çalıştırın.
+   - Alternatif olarak GitHub sayfasında sağ üstteki **Code** -> **Download ZIP** seçeneğiyle projeyi arşiv olarak indirip klasöre çıkartın.
+
+2. **Visual Studio ile Açın:**
+   - İndirdiğiniz klasörün içindeki `YMH219-NotepadApp.csproj` (veya `.slnx`) dosyasına çift tıklayarak projeyi **Visual Studio 2026** (.NET 10.0) ile açın.
+
+3. **Projeyi Derleyin:**
+   - Bu proje yalnızca .NET 10.0 ile yerleşik gelen `System.Text.Json` ve `System.IO` kütüphanelerini kullandığından harici bir NuGet paketi kurulumu gerekmez.
+   - Üst menüden **Derle -> Çözümü Derle** (`Ctrl + Shift + B`) seçeneğiyle projenin hatasız derlendiğini doğrulayın.
+
+4. **Uygulamayı Başlatın:**
+   - Üst araç çubuğundaki yeşil **Başlat** butonuna tıklayın veya klavyeden **`F5`** tuşuna basın.
+     
