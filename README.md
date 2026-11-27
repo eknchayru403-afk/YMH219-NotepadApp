@@ -22,6 +22,14 @@ Bu proje, C# Windows Forms (.NET 10.0) kullanılarak geliştirilmiş; kullanıc�
 * **Arama, Kategori Filtreleme & Zengin Metin Biçimlendirme:** Başlık ve içerikte anlık kelime araması, kategori bazlı filtreleme ve `RichTextBox` üzerinde seçili metni **Kalın**, *İtalik* ve <u>Altı Çizili</u> yapma desteği sunar.
 * **Düz Metin (`.txt`) Dışa Aktarma:** Seçili veya aktif not, `StreamWriter` ve `SaveFileDialog` kullanılarak başlık, kategori ve tarih bilgileriyle birlikte `.txt` dosyası olarak dışa aktarılabilir.
 
+* ## Ekran Görüntüleri
+
+### 1. Not Ekleme, Kategori Seçimi ve JSON Kayıt Görünümü
+![Not Ekleme ve JSON Kayıt](ekran1.png)
+
+### 2. Arama / Kategori Filtreleme ve Otomatik Geri Yükleme Görünümü
+![Filtreleme ve Geri Yükleme](ekran2.png)
+
 * ## Bilinen Sınırlamalar ve Geliştirme Notları
 
 * Not verileri uygulamanın çalıştığı dizindeki yerel `notlar.json` dosyasında düz metin JSON olarak tutulmaktadır; bulut senkronizasyonu veya parola korumalı şifreleme desteği bulunmamaktadır.
